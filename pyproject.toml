@@ -1,0 +1,10 @@
+[project]
+name = "servicemate-agent"
+version = "0.1.0"
+description = "A tool-using customer-service agent with persistent state and consent-based memory"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
+
